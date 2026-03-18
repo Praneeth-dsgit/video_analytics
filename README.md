@@ -1,3 +1,4 @@
+
 # Football Analytics - Real-time Computer Vision Pipeline
 
 This project implements a **real-time football analytics system** using computer vision and deep learning. It ingests a live or recorded video feed of a football match, performs detection and tracking, computes player and ball analytics, and streams results to a **real-time dashboard**.
