@@ -143,4 +143,3 @@ To enable OpenAI LLM insights, set `OPENAI_API_KEY`.
   - Or use `dashboard/web/src/components/Dashboard.tsx`
 
 Optional: set `VITE_WS_URL=ws://localhost:8000/ws` for custom URLs.
-
