@@ -56,10 +56,8 @@ htmlcov/
 .pytest_cache/
 .tox/
 
-# Optional: uncomment to ignore large video files (track small samples only)
-# video/*.mp4
-# video/*.avi
-# video/*.mkv
+# Video folder (large media; track samples elsewhere if needed)
+video/
 
 # Model weights (if you download large .pt files)
 # *.pt
