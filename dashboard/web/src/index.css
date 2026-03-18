@@ -1,0 +1,17 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  @apply bg-[#0B0F14] text-slate-100 antialiased;
+}
+
+:root {
+  --panel: #121821;
+  --panel-2: #0f1520;
+  --team-home: #2b7cff;
+  --team-away: #ff3b5c;
+  --critical: #ff3b5c;
+  --warning: #fbbf24;
+  --info: #38bdf8;
+}
